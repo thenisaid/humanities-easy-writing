@@ -3,7 +3,7 @@
 > **쉽게 읽히면서도 여운이 남는 한국어 글쓰기·퇴고 오픈소스 에이전트 스킬**  
 > A research-backed Korean plain-writing & anti-AI-slop Agent Skill (`SKILL.md`) for essays, columns, LinkedIn/Brunch posts, newsletters, and UX/public notices.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](LICENSE)
 
 ## 왜 만들었나요?
 
@@ -71,4 +71,8 @@ npx skills add thenisaid/humanities-easy-writing -g
 
 ## 라이선스
 
-[MIT License](LICENSE)
+[CC BY-NC-ND 4.0 (Attribution-NonCommercial-NoDerivatives 4.0 International)](LICENSE) — © 2026 thenisaid
+
+- **허용:** 출처를 밝히고 원형 그대로 공유, 개인 학습·참고, 비영리 목적의 도구 설치 및 사용
+- **금지:** 수정·변경·번역·2차적 저작물 작성 및 배포, 상업적 이용, 재판매·유료 재배포
+- 전문: <https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode>
